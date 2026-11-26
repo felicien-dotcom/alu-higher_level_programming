@@ -1,20 +1,27 @@
 #!/usr/bin/python3
 """Module that defines a Square class with a size property."""
+
+
 class Square:
     """Defines a square with a getter and setter for its size."""
+
     def __init__(self, size=0):
         """Initialize a square with an optional size.
+
         Args:
             size (int): the size of the square.
         """
         self.size = size
+
     @property
     def size(self):
         """Get the size of the square."""
         return self.__size
+
     @size.setter
     def size(self, value):
         """Set the size of the square.
+
         Raises:
             TypeError: if value is not an integer.
             ValueError: if value is less than 0.
@@ -24,6 +31,7 @@ class Square:
         if value < 0:
             raise ValueError("size must be >= 0")
         self.__size = value
+
     def area(self):
         """Return the current area of the square."""
         return self.__size ** 2
